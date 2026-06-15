@@ -1,0 +1,96 @@
+{
+  "hours": {
+    "Monday": "08:00 - 23:00",
+    "Tuesday": "08:00 - 23:00",
+    "Wednesday": "08:00 - 23:00",
+    "Thursday": "08:00 - 23:00",
+    "Friday": "08:00 - 20:00",
+    "Saturday": "10:00 - 18:00",
+    "Sunday": "12:00 - 22:00"
+  },
+  "books": [
+    {
+      "id": "BK-1001",
+      "title": "Introduction to Algorithms",
+      "author": "Cormen, Leiserson, Rivest, Stein",
+      "subject": "Computer Science",
+      "isbn": "9780262046305",
+      "copiesTotal": 6,
+      "copiesAvailable": 2,
+      "location": "Floor 3, Aisle CS-12",
+      "dueIfBorrowed": "2026-06-27"
+    },
+    {
+      "id": "BK-1002",
+      "title": "Clean Code",
+      "author": "Robert C. Martin",
+      "subject": "Software Engineering",
+      "isbn": "9780132350884",
+      "copiesTotal": 4,
+      "copiesAvailable": 0,
+      "location": "Floor 3, Aisle CS-04",
+      "dueIfBorrowed": "2026-06-18"
+    },
+    {
+      "id": "BK-1003",
+      "title": "Artificial Intelligence: A Modern Approach",
+      "author": "Stuart Russell, Peter Norvig",
+      "subject": "Artificial Intelligence",
+      "isbn": "9780134610993",
+      "copiesTotal": 5,
+      "copiesAvailable": 3,
+      "location": "Floor 3, Aisle AI-01",
+      "dueIfBorrowed": "2026-06-30"
+    },
+    {
+      "id": "BK-1004",
+      "title": "The Pragmatic Programmer",
+      "author": "Andrew Hunt, David Thomas",
+      "subject": "Software Engineering",
+      "isbn": "9780135957059",
+      "copiesTotal": 3,
+      "copiesAvailable": 1,
+      "location": "Floor 3, Aisle CS-05",
+      "dueIfBorrowed": "2026-06-22"
+    },
+    {
+      "id": "BK-1005",
+      "title": "Linear Algebra and Its Applications",
+      "author": "Gilbert Strang",
+      "subject": "Mathematics",
+      "isbn": "9780030105678",
+      "copiesTotal": 4,
+      "copiesAvailable": 4,
+      "location": "Floor 2, Aisle MA-09",
+      "dueIfBorrowed": null
+    },
+    {
+      "id": "BK-1006",
+      "title": "Sapiens: A Brief History of Humankind",
+      "author": "Yuval Noah Harari",
+      "subject": "History",
+      "isbn": "9780062316097",
+      "copiesTotal": 5,
+      "copiesAvailable": 2,
+      "location": "Floor 1, Aisle HS-22",
+      "dueIfBorrowed": "2026-06-19"
+    },
+    {
+      "id": "BK-1007",
+      "title": "Designing Data-Intensive Applications",
+      "author": "Martin Kleppmann",
+      "subject": "Computer Science",
+      "isbn": "9781449373320",
+      "copiesTotal": 4,
+      "copiesAvailable": 0,
+      "location": "Floor 3, Aisle CS-18",
+      "dueIfBorrowed": "2026-06-16"
+    }
+  ],
+  "studyRooms": [
+    { "id": "SR-A", "floor": 2, "capacity": 6, "hasWhiteboard": true, "freeSlots": ["09:00-10:00", "13:00-14:00", "16:00-17:00"] },
+    { "id": "SR-B", "floor": 2, "capacity": 4, "hasWhiteboard": true, "freeSlots": ["10:00-11:00", "15:00-16:00"] },
+    { "id": "SR-C", "floor": 3, "capacity": 10, "hasWhiteboard": true, "freeSlots": ["11:00-12:00", "17:00-18:00"] },
+    { "id": "SR-D", "floor": 1, "capacity": 2, "hasWhiteboard": false, "freeSlots": ["08:00-09:00", "12:00-13:00", "18:00-19:00"] }
+  ]
+}

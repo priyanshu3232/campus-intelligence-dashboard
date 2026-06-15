@@ -1,0 +1,61 @@
+{
+  "hours": {
+    "breakfast": "07:30 - 10:00",
+    "lunch": "12:00 - 14:30",
+    "dinner": "18:30 - 21:00",
+    "weekendNote": "Brunch served 09:00 - 13:00 on Saturday and Sunday."
+  },
+  "dietaryLegend": ["vegetarian", "vegan", "gluten-free", "halal", "contains-nuts", "dairy-free"],
+  "menu": {
+    "Monday": {
+      "breakfast": [
+        { "name": "Masala Dosa", "price": 60, "dietary": ["vegetarian", "vegan"] },
+        { "name": "Scrambled Eggs & Toast", "price": 70, "dietary": ["vegetarian"] }
+      ],
+      "lunch": [
+        { "name": "Paneer Butter Masala with Naan", "price": 140, "dietary": ["vegetarian", "contains-nuts"] },
+        { "name": "Grilled Chicken Bowl", "price": 170, "dietary": ["halal", "gluten-free"] },
+        { "name": "Quinoa Buddha Bowl", "price": 150, "dietary": ["vegan", "gluten-free", "dairy-free"] }
+      ],
+      "dinner": [
+        { "name": "Veg Hakka Noodles", "price": 120, "dietary": ["vegetarian", "vegan"] },
+        { "name": "Fish Curry & Rice", "price": 180, "dietary": ["gluten-free", "dairy-free"] }
+      ]
+    },
+    "Tuesday": {
+      "breakfast": [
+        { "name": "Idli Sambar", "price": 50, "dietary": ["vegetarian", "vegan", "gluten-free"] },
+        { "name": "Pancakes with Maple Syrup", "price": 90, "dietary": ["vegetarian"] }
+      ],
+      "lunch": [
+        { "name": "Rajma Chawal", "price": 110, "dietary": ["vegetarian", "vegan", "gluten-free"] },
+        { "name": "Chicken Biryani", "price": 180, "dietary": ["halal", "contains-nuts"] }
+      ],
+      "dinner": [
+        { "name": "Margherita Pizza", "price": 160, "dietary": ["vegetarian"] },
+        { "name": "Falafel Wrap", "price": 130, "dietary": ["vegan", "dairy-free"] }
+      ]
+    },
+    "Wednesday": {
+      "breakfast": [
+        { "name": "Aloo Paratha with Curd", "price": 70, "dietary": ["vegetarian"] },
+        { "name": "Fruit & Granola Bowl", "price": 95, "dietary": ["vegetarian", "contains-nuts"] }
+      ],
+      "lunch": [
+        { "name": "Chole Bhature", "price": 120, "dietary": ["vegetarian"] },
+        { "name": "Tofu Stir Fry with Rice", "price": 150, "dietary": ["vegan", "gluten-free", "dairy-free"] }
+      ],
+      "dinner": [
+        { "name": "Mutton Rogan Josh with Rice", "price": 210, "dietary": ["halal", "gluten-free"] },
+        { "name": "Veg Lasagne", "price": 160, "dietary": ["vegetarian"] }
+      ]
+    }
+  },
+  "todaysSpecial": {
+    "name": "Tech Fest Combo: Loaded Nachos + Cold Coffee",
+    "price": 130,
+    "availableUntil": "2026-06-13T21:00:00",
+    "dietary": ["vegetarian"],
+    "note": "Discounted combo for the duration of the tech fest."
+  }
+}

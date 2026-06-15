@@ -1,0 +1,98 @@
+{
+  "events": [
+    {
+      "id": "EV-2001",
+      "title": "TechFest 2026: Opening Keynote",
+      "category": "Tech Fest",
+      "club": "Student Council",
+      "date": "2026-06-13",
+      "startTime": "10:00",
+      "endTime": "11:30",
+      "location": "Main Auditorium",
+      "description": "Inaugural keynote on the future of AI in education, followed by the fest schedule reveal.",
+      "registrationRequired": false,
+      "tags": ["ai", "keynote", "techfest"]
+    },
+    {
+      "id": "EV-2002",
+      "title": "Hands-on Workshop: Building with the Model Context Protocol",
+      "category": "Workshop",
+      "club": "Coding Club",
+      "date": "2026-06-13",
+      "startTime": "14:00",
+      "endTime": "16:30",
+      "location": "Lab 204, CS Block",
+      "description": "Build your first MCP server and connect it to an LLM assistant. Bring a laptop with Node.js installed.",
+      "registrationRequired": true,
+      "seatsLeft": 12,
+      "tags": ["mcp", "workshop", "ai", "hands-on"]
+    },
+    {
+      "id": "EV-2003",
+      "title": "Robotics Showcase & Battle",
+      "category": "Tech Fest",
+      "club": "Robotics Society",
+      "date": "2026-06-14",
+      "startTime": "11:00",
+      "endTime": "17:00",
+      "location": "Open Air Theatre",
+      "description": "Watch student-built bots compete in the annual sumo and line-follower battles.",
+      "registrationRequired": false,
+      "tags": ["robotics", "competition", "techfest"]
+    },
+    {
+      "id": "EV-2004",
+      "title": "Acoustic Night",
+      "category": "Cultural",
+      "club": "Music Club",
+      "date": "2026-06-14",
+      "startTime": "19:00",
+      "endTime": "21:30",
+      "location": "Amphitheatre",
+      "description": "An evening of unplugged performances by student bands and solo artists.",
+      "registrationRequired": false,
+      "tags": ["music", "cultural", "evening"]
+    },
+    {
+      "id": "EV-2005",
+      "title": "Startup Pitch Competition",
+      "category": "Entrepreneurship",
+      "club": "E-Cell",
+      "date": "2026-06-15",
+      "startTime": "13:00",
+      "endTime": "17:00",
+      "location": "Seminar Hall B",
+      "description": "Teams pitch to a panel of investors for a seed prize pool of ₹2,00,000.",
+      "registrationRequired": true,
+      "seatsLeft": 4,
+      "tags": ["startup", "pitch", "competition"]
+    },
+    {
+      "id": "EV-2006",
+      "title": "Competitive Programming Contest",
+      "category": "Workshop",
+      "club": "Coding Club",
+      "date": "2026-06-16",
+      "startTime": "15:00",
+      "endTime": "18:00",
+      "location": "Lab 201, CS Block",
+      "description": "A 3-hour ICPC-style contest. Top 3 teams qualify for the regional round.",
+      "registrationRequired": true,
+      "seatsLeft": 30,
+      "tags": ["programming", "contest", "algorithms"]
+    },
+    {
+      "id": "EV-2007",
+      "title": "Photography Walk",
+      "category": "Cultural",
+      "club": "Photography Club",
+      "date": "2026-06-17",
+      "startTime": "06:30",
+      "endTime": "08:30",
+      "location": "Campus Lake (meet at Gate 2)",
+      "description": "Golden-hour photo walk around campus. All skill levels welcome.",
+      "registrationRequired": false,
+      "tags": ["photography", "outdoor", "cultural"]
+    }
+  ]
+}

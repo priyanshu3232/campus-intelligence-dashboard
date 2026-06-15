@@ -1,0 +1,54 @@
+{
+  "handbook": [
+    {
+      "id": "POL-ATT",
+      "topic": "Attendance",
+      "title": "Minimum Attendance Requirement",
+      "body": "Students must maintain at least 75% attendance in every registered course. Falling below 75% may result in being barred from the end-semester examination. Medical exemptions require documentation submitted to the academic office within 7 days."
+    },
+    {
+      "id": "POL-GRD",
+      "topic": "Grading",
+      "title": "Grading Scale & GPA",
+      "body": "Grades follow a 10-point scale: A+ (10), A (9), B (8), C (7), D (6), E (5, pass), F (fail). GPA is the credit-weighted average of grade points. A CGPA below 5.0 places a student on academic probation."
+    },
+    {
+      "id": "POL-REA",
+      "topic": "Re-evaluation",
+      "title": "Answer-script Re-evaluation",
+      "body": "A student may request re-evaluation of an end-semester answer script within 10 working days of result publication by paying the prescribed fee per paper. Revised marks, higher or lower, are final."
+    },
+    {
+      "id": "POL-WD",
+      "topic": "Withdrawal",
+      "title": "Course Withdrawal Policy",
+      "body": "A course may be withdrawn up to the end of the 6th week of the semester without academic penalty; a 'W' is recorded on the transcript. Withdrawal after this window is not permitted except for documented medical reasons."
+    },
+    {
+      "id": "POL-PLG",
+      "topic": "Academic Integrity",
+      "title": "Plagiarism & Academic Misconduct",
+      "body": "Plagiarism, including unattributed AI-generated content, is a serious offence. A first proven instance results in a zero for the assessment; a second results in an F for the course and referral to the disciplinary committee."
+    },
+    {
+      "id": "POL-LIB",
+      "topic": "Library",
+      "title": "Borrowing Rules",
+      "body": "Undergraduate students may borrow up to 4 books for 14 days; postgraduate students up to 8 books for 21 days. Overdue fines accrue at ₹5 per book per day. Reference and reserve materials cannot be borrowed."
+    }
+  ],
+  "deadlines": [
+    { "id": "DL-1", "title": "Last day to add/drop courses", "date": "2026-06-20", "category": "Registration" },
+    { "id": "DL-2", "title": "Mid-semester project proposal submission", "date": "2026-06-28", "category": "Submission" },
+    { "id": "DL-3", "title": "Course withdrawal deadline (6th week)", "date": "2026-07-10", "category": "Registration" },
+    { "id": "DL-4", "title": "End-semester exam registration closes", "date": "2026-07-15", "category": "Examination" },
+    { "id": "DL-5", "title": "Scholarship renewal application", "date": "2026-06-25", "category": "Finance" }
+  ],
+  "examSchedule": [
+    { "course": "CS301 Data Structures", "date": "2026-07-22", "time": "09:30 - 12:30", "venue": "Exam Hall 1" },
+    { "course": "CS305 Operating Systems", "date": "2026-07-24", "time": "09:30 - 12:30", "venue": "Exam Hall 2" },
+    { "course": "MA201 Linear Algebra", "date": "2026-07-26", "time": "14:00 - 17:00", "venue": "Exam Hall 1" },
+    { "course": "CS310 Artificial Intelligence", "date": "2026-07-28", "time": "09:30 - 12:30", "venue": "Exam Hall 3" },
+    { "course": "HS101 Critical Thinking", "date": "2026-07-30", "time": "14:00 - 16:00", "venue": "Exam Hall 2" }
+  ]
+}
